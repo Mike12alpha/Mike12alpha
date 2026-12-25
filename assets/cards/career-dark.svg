@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="302" viewBox="0 0 860 302" role="img" aria-labelledby="t d">
+<title id="t">Career timeline</title>
+<desc id="d">Glosix Group: General Manager · Lead AI Engineer, 2023 to present. Speed Auto Systems: General Manager, 2023 to present. Karzansoft: Business Manager, 2023 to 2026. Pakistan Army: Commissioned Officer (Captain), 2019 to 2023. NUST: BS Software Engineering, 2015 to 2019.</desc>
+<style>
+text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}
+.m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.up{animation:up .7s cubic-bezier(.2,.7,.2,1) both}
+.still{display:none}
+
+@keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes beat{0%,100%{r:4;opacity:1}50%{r:7;opacity:.35}}
+.bar{transform-box:fill-box;transform-origin:left center;animation:bar 1.1s cubic-bezier(.2,.7,.2,1) both}
+.now{animation:beat 2.4s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){
+*{animation:none!important}
+.mv{display:none}
+.still{display:inline}
+}
+</style>
+<rect x=".5" y=".5" width="859" height="301" rx="14" fill="#0B1118" stroke="#2C5467"/>
+
+<text class="m" x="30" y="34" font-size="11" letter-spacing="3" fill="#9CE6F3">CAREER</text>
+<path d="M290 48 V268" stroke="#2C5467" stroke-dasharray="2 5"/><text class="m" x="290" y="286" font-size="11" text-anchor="middle" fill="#9FB3C2">2015</text>
+<path d="M470.66666666666663 48 V268" stroke="#2C5467" stroke-dasharray="2 5"/><text class="m" x="470.66666666666663" y="286" font-size="11" text-anchor="middle" fill="#9FB3C2">2019</text>
+<path d="M651.3333333333333 48 V268" stroke="#2C5467" stroke-dasharray="2 5"/><text class="m" x="651.3333333333333" y="286" font-size="11" text-anchor="middle" fill="#9FB3C2">2023</text>
+<path d="M786.8333333333333 48 V268" stroke="#2C5467" stroke-dasharray="2 5"/><text class="m" x="786.8333333333333" y="286" font-size="11" text-anchor="middle" fill="#9FB3C2">2026</text>
+<g class="up" style="animation-delay:0s"><text x="30" y="71" font-size="13.5" font-weight="600" fill="#F5F8FC">Glosix Group</text><text x="30" y="86" font-size="11.5" fill="#9FB3C2">General Manager · Lead AI Engineer</text></g>
+<rect class="bar" style="animation-delay:0.3s" x="662.6" y="67" width="168.5" height="10" rx="5" fill="#9CE6F3"/>
+<circle class="now" cx="831.1" cy="72" r="4" fill="#9CE6F3"/>
+<g class="up" style="animation-delay:0.12s"><text x="30" y="111" font-size="13.5" font-weight="600" fill="#F5F8FC">Speed Auto Systems</text><text x="30" y="126" font-size="11.5" fill="#9FB3C2">General Manager</text></g>
+<rect class="bar" style="animation-delay:0.44999999999999996s" x="677.5" y="107" width="153.6" height="10" rx="5" fill="#9CE6F3"/>
+<circle class="now" cx="831.1" cy="112" r="4" fill="#9CE6F3"/>
+<g class="up" style="animation-delay:0.24s"><text x="30" y="151" font-size="13.5" font-weight="600" fill="#F5F8FC">Karzansoft</text><text x="30" y="166" font-size="11.5" fill="#9FB3C2">Business Manager</text></g>
+<rect class="bar" style="animation-delay:0.6s" x="677.5" y="147" width="109.3" height="10" rx="5" fill="#2C5467"/>
+<g class="up" style="animation-delay:0.36s"><text x="30" y="191" font-size="13.5" font-weight="600" fill="#F5F8FC">Pakistan Army</text><text x="30" y="206" font-size="11.5" fill="#9FB3C2">Commissioned Officer (Captain)</text></g>
+<rect class="bar" style="animation-delay:0.75s" x="493.3" y="187" width="180.7" height="10" rx="5" fill="#2C5467"/>
+<g class="up" style="animation-delay:0.48s"><text x="30" y="231" font-size="13.5" font-weight="600" fill="#F5F8FC">NUST</text><text x="30" y="246" font-size="11.5" fill="#9FB3C2">BS Software Engineering</text></g>
+<rect class="bar" style="animation-delay:0.8999999999999999s" x="320.3" y="227" width="187.9" height="10" rx="5" fill="#2C5467"/>
+</svg>

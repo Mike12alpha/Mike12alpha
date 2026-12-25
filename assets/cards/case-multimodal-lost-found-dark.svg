@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="206" viewBox="0 0 424 206" role="img" aria-labelledby="t d">
+<title id="t">Multimodal Lost &amp; Found</title>
+<desc id="d">Combining visual, semantic, geographic and time signals to identify potential matches without delegating ownership decisions to AI. Workflow: Lost / found reports, Image + text embeddings, Spatial / time scoring, Ownership verification, Human release.</desc>
+<style>
+text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}
+.m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.up{animation:up .7s cubic-bezier(.2,.7,.2,1) both}
+.still{display:none}
+
+@keyframes st{0%{opacity:0}3.0%{opacity:1}18.0%{opacity:1}20.0%,100%{opacity:0}}
+.s{opacity:0;animation:st 11s linear infinite}
+.card{animation:fade .8s 0s both}
+@media (prefers-reduced-motion: reduce){
+*{animation:none!important}
+.mv{display:none}
+.still{display:inline}
+}
+</style>
+<rect x=".5" y=".5" width="423" height="205" rx="14" fill="#0B1118" stroke="#2C5467"/>
+<g class="card">
+<text class="m" x="28" y="36" font-size="11" letter-spacing="2.5" fill="#9CE6F3">FEATURED 03</text>
+<text x="28" y="66" font-size="19" font-weight="700" fill="#F5F8FC">Multimodal Lost &amp; Found</text>
+<text x="28" y="90" font-size="12.5" fill="#9FB3C2">Combining visual, semantic, geographic and time signals to</text>
+<text x="28" y="108" font-size="12.5" fill="#9FB3C2">identify potential matches without delegating ownership</text>
+<text x="28" y="126" font-size="12.5" fill="#9FB3C2">decisions to AI.</text>
+<path d="M28 160 H396" stroke="#2C5467" stroke-width="1.4"/>
+<circle cx="28" cy="160" r="5" fill="#121D28" stroke="#2C5467" stroke-width="1.4"/>
+<circle cx="120" cy="160" r="5" fill="#121D28" stroke="#2C5467" stroke-width="1.4"/>
+<circle cx="212" cy="160" r="5" fill="#121D28" stroke="#2C5467" stroke-width="1.4"/>
+<circle cx="304" cy="160" r="5" fill="#121D28" stroke="#2C5467" stroke-width="1.4"/>
+<circle cx="396" cy="160" r="5" fill="#121D28" stroke="#2C5467" stroke-width="1.4"/>
+<circle class="s" style="animation-delay:0s" cx="28" cy="160" r="5" fill="#F099D1" stroke="#9CE6F3" stroke-width="1.4"/>
+<circle class="s" style="animation-delay:2.2s" cx="120" cy="160" r="5" fill="#F099D1" stroke="#9CE6F3" stroke-width="1.4"/>
+<circle class="s" style="animation-delay:4.4s" cx="212" cy="160" r="5" fill="#F099D1" stroke="#9CE6F3" stroke-width="1.4"/>
+<circle class="s" style="animation-delay:6.6s" cx="304" cy="160" r="5" fill="#F099D1" stroke="#9CE6F3" stroke-width="1.4"/>
+<circle class="s" style="animation-delay:8.8s" cx="396" cy="160" r="5" fill="#F099D1" stroke="#9CE6F3" stroke-width="1.4"/>
+<text class="m s" style="animation-delay:0s" x="28" y="188" font-size="11.5" fill="#C3CEDB">01  Lost / found reports</text>
+<text class="m s" style="animation-delay:2.2s" x="28" y="188" font-size="11.5" fill="#C3CEDB">02  Image + text embeddings</text>
+<text class="m s" style="animation-delay:4.4s" x="28" y="188" font-size="11.5" fill="#C3CEDB">03  Spatial / time scoring</text>
+<text class="m s" style="animation-delay:6.6s" x="28" y="188" font-size="11.5" fill="#C3CEDB">04  Ownership verification</text>
+<text class="m s" style="animation-delay:8.8s" x="28" y="188" font-size="11.5" fill="#C3CEDB">05  Human release</text>
+<text class="m still" x="28" y="188" font-size="11.5" fill="#C3CEDB">Lost / found reports → Human release</text>
+<text class="m" x="396" y="36" font-size="11" text-anchor="end" fill="#9FB3C2">read →</text>
+</g>
+</svg>
