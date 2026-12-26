@@ -13,7 +13,7 @@
 I work where general management meets software engineering: agentic AI, enterprise software, secure workflows and practical product development. I studied software engineering at NUST, served as a commissioned officer in the Pakistan Army, and now run cross-functional operations at Glosix Group while leading its AI engineering.
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/principle-dark.svg"><img src="assets/cards/principle-light.svg" alt="Engineering principle: AI proposes, deterministic controls validate, and people remain accountable for consequential decisions." width="100%"></picture>
+  <a href="https://mike12alpha.github.io/work/?view=map"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/areas-dark.svg"><img src="assets/cards/areas-light.svg" alt="54 case studies in five areas of work: Product and Sector Platforms 18, Applied AI and Intelligent Systems 11, Enterprise and Operating Systems 11, Data, Developer and Assurance Tools 10, Digital Experience and Strategy 4." width="100%"></picture></a>
 </p>
 
 ## Selected case studies

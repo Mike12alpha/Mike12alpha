@@ -88,9 +88,9 @@ function header(t) {
   const cx = 690;
   const cy = 132;
   const rings = [
-    { rx: 150, ry: 96, label: 'propose' },
-    { rx: 118, ry: 75, label: 'validate' },
-    { rx: 88, ry: 56, label: 'approve' },
+    { rx: 150, ry: 96 },
+    { rx: 118, ry: 75 },
+    { rx: 88, ry: 56 },
   ];
   const lanes = [
     `M452 34 C540 40 590 86 ${cx} ${cy}`,
@@ -102,11 +102,9 @@ function header(t) {
   const css = `
 @keyframes draw{from{stroke-dashoffset:3200;fill-opacity:0}60%{fill-opacity:0}to{stroke-dashoffset:0;fill-opacity:1}}
 @keyframes ring{0%,100%{stroke:${t.line};stroke-width:1}8%,26%{stroke:${t.acc};stroke-width:1.6}34%{stroke:${t.line};stroke-width:1}}
-@keyframes lab{0%,100%{fill:${t.mut}}8%,26%{fill:${t.acc}}34%{fill:${t.mut}}}
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .mk path{fill:${t.fg};stroke:${t.acc};stroke-width:6;stroke-dasharray:3200;animation:draw 2.6s ease-out both}
 .rg{fill:none;stroke:${t.line};animation:ring 7.5s linear infinite}
-.lb{fill:${t.mut};animation:lab 7.5s linear infinite}
 .rule{transform-origin:64px 0;animation:grow 1s .5s cubic-bezier(.2,.7,.2,1) both}`;
   const body = `
 ${rings.map((r, i) => `<ellipse class="rg" style="animation-delay:${2.6 + i * 2.5}s" cx="${cx}" cy="${cy}" rx="${r.rx}" ry="${r.ry}"/>`).join('\n')}
@@ -116,44 +114,49 @@ ${lanes.map((p, i) => `<circle r="${i % 2 ? 3 : 3.6}" fill="${t.acc}" opacity="0
 <g class="mk" transform="translate(${cx - 53} ${cy - 44}) scale(.15)">
 ${MARK.map((d) => `<path d="${d}"/>`).join('\n')}
 </g>
-<g class="m" font-size="11" text-anchor="middle">
-${rings.map((r, i) => `<rect x="${cx - 33}" y="${cy - r.ry - 8}" width="66" height="16" fill="${t.bg}"/><text class="lb" style="animation-delay:${2.6 + i * 2.5}s" x="${cx}" y="${cy - r.ry + 4}">${r.label}</text>`).join('\n')}
-</g>
 <text class="m up" style="animation-delay:.1s" x="64" y="78" font-size="13" letter-spacing="3.5" fill="${t.acc}">ENGINEERING × LEADERSHIP</text>
 <text class="up" style="animation-delay:.25s" x="64" y="136" font-size="46" font-weight="700" fill="${t.fg}">Mubashir Hussain</text>
 <rect class="rule" x="64" y="156" width="250" height="2" fill="${t.acc}"/>
 <text class="up" style="animation-delay:.55s" x="64" y="192" font-size="20" fill="${t.soft}">General Manager · Lead AI Engineer</text>
 <text class="m up" style="animation-delay:.7s" x="64" y="222" font-size="12" fill="${t.mut}">Agentic AI · Software architecture · Product leadership</text>`;
-  return svg(860, 264, t, 'Mubashir Hussain, General Manager and Lead AI Engineer', 'The Alpha Core monogram inside three rings named propose, validate and approve. Points of light travel through the rings to the mark.', css, body);
+  return svg(860, 264, t, 'Mubashir Hussain, General Manager and Lead AI Engineer', 'The Alpha Core monogram inside three rings. Points of light travel through the rings to the mark.', css, body);
 }
 
-function principle(t) {
-  const steps = [
-    { a: 'AI proposes', b: 'drafts, plans and suggestions' },
-    { a: 'Controls validate', b: 'deterministic checks and policy' },
-    { a: 'People approve', b: 'accountable for the decision' },
-  ];
-  const w = 236;
-  const gap = 46;
+// Case studies per area of work. Keep in step with the catalogue on the site.
+const AREAS = [
+  { name: 'Product & Sector Platforms', n: 18, accent: '#A6A0FF' },
+  { name: 'Applied AI & Intelligent Systems', n: 11, accent: '#45C6E8' },
+  { name: 'Enterprise & Operating Systems', n: 11, accent: '#59D7AA' },
+  { name: 'Data, Developer & Assurance Tools', n: 10, accent: '#F4BC74' },
+  { name: 'Digital Experience & Strategy', n: 4, accent: '#F099D1' },
+];
+
+function areas(t) {
+  const w = 148;
+  const gap = 15;
   const x0 = 30;
+  const max = Math.max(...AREAS.map((a) => a.n));
+  const total = AREAS.reduce((sum, a) => sum + a.n, 0);
+  const dur = AREAS.length * 1.8;
   const css = `
-@keyframes on{0%,100%{stroke:${t.line}}6%,28%{stroke:${t.acc}}36%{stroke:${t.line}}}
-@keyframes num{0%,100%{fill:${t.mut}}6%,28%{fill:${t.acc}}36%{fill:${t.mut}}}
-.pill{fill:${t.surf};stroke:${t.line};stroke-width:1.4;animation:on 6s linear infinite}
-.n{fill:${t.mut};animation:num 6s linear infinite}`;
+@keyframes on{0%,100%{stroke:${t.line}}4%,16%{stroke:${t.acc}}22%{stroke:${t.line}}}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.tile{fill:${t.surf};stroke:${t.line};stroke-width:1.4;animation:on ${dur}s linear infinite}
+.bar{transform-box:fill-box;transform-origin:left center;animation:fill 1.1s cubic-bezier(.2,.7,.2,1) both}`;
   const body = `
-<text class="m" x="30" y="34" font-size="11" letter-spacing="3" fill="${t.acc}">ENGINEERING PRINCIPLE</text>
-${steps.map((s, i) => {
+<text class="m" x="30" y="34" font-size="11" letter-spacing="3" fill="${t.acc}">${total} CASE STUDIES · ${AREAS.length} AREAS OF WORK</text>
+${AREAS.map((a, i) => {
     const x = x0 + i * (w + gap);
-    return `<g class="up" style="animation-delay:${i * 0.15}s">
-<rect class="pill" style="animation-delay:${i * 2}s" x="${x}" y="52" width="${w}" height="70" rx="12"/>
-<text class="m n" style="animation-delay:${i * 2}s" x="${x + 18}" y="80" font-size="12">0${i + 1}</text>
-<text x="${x + 46}" y="81" font-size="17" font-weight="600" fill="${t.fg}">${s.a}</text>
-<text x="${x + 46}" y="103" font-size="12" fill="${t.mut}">${s.b}</text>
-</g>${i < 2 ? `\n<path d="M${x + w + 6} 87 H${x + w + gap - 10}" stroke="${t.line}" stroke-width="1.4"/><path d="M${x + w + gap - 12} 82 l7 5 l-7 5" fill="none" stroke="${t.line}" stroke-width="1.4"/>` : ''}`;
-  }).join('\n')}
-<circle class="mv" r="4" cy="87" fill="${t.acc}"><animate attributeName="cx" dur="6s" repeatCount="indefinite" values="${x0};${x0 + w};${x0 + w + gap};${x0 + 2 * w + gap};${x0 + 2 * (w + gap)};${x0 + 3 * w + 2 * gap}" keyTimes="0;.28;.36;.62;.7;1"/><animate attributeName="opacity" dur="6s" repeatCount="indefinite" values="0;0;1;0;1;0;0" keyTimes="0;.27;.3;.36;.64;.7;1"/></circle>`;
-  return svg(860, 146, t, 'Engineering principle', 'AI proposes, deterministic controls validate, and people remain accountable for consequential decisions.', css, body);
+    const name = wrap(a.name, 19);
+    return `<g class="up" style="animation-delay:${i * 0.12}s">
+<rect class="tile" style="animation-delay:${i * 1.8}s" x="${x}" y="52" width="${w}" height="118" rx="12"/>
+<text x="${x + 16}" y="92" font-size="32" font-weight="700" fill="${t.fg}">${a.n}</text>
+${name.map((l, j) => `<text x="${x + 16}" y="${116 + j * 16}" font-size="12.5" fill="${t.soft}">${esc(l)}</text>`).join('\n')}
+<rect x="${x + 16}" y="154" width="${w - 32}" height="4" rx="2" fill="${t.line}" opacity=".5"/>
+<rect class="bar" style="animation-delay:${0.4 + i * 0.12}s" x="${x + 16}" y="154" width="${Math.round(((w - 32) * a.n) / max)}" height="4" rx="2" fill="${a.accent}"/>
+</g>`;
+  }).join('\n')}`;
+  return svg(860, 192, t, 'Case studies by area of work', AREAS.map((a) => `${a.name}: ${a.n}`).join('. ') + '.', css, body);
 }
 
 function caseCard(t, c, i) {
@@ -255,7 +258,7 @@ const put = (name, make) => {
 
 if (!only) {
   put('header', header);
-  put('principle', principle);
+  put('areas', areas);
   put('career', career);
   CASES.forEach((c, i) => put(`case-${c.slug}`, (t) => caseCard(t, c, i)));
 }

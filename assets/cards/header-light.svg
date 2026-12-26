@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="264" viewBox="0 0 860 264" role="img" aria-labelledby="t d">
 <title id="t">Mubashir Hussain, General Manager and Lead AI Engineer</title>
-<desc id="d">The Alpha Core monogram inside three rings named propose, validate and approve. Points of light travel through the rings to the mark.</desc>
+<desc id="d">The Alpha Core monogram inside three rings. Points of light travel through the rings to the mark.</desc>
 <style>
 text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}
 .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
@@ -11,11 +11,9 @@ text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}
 
 @keyframes draw{from{stroke-dashoffset:3200;fill-opacity:0}60%{fill-opacity:0}to{stroke-dashoffset:0;fill-opacity:1}}
 @keyframes ring{0%,100%{stroke:#C5D3DF;stroke-width:1}8%,26%{stroke:#0B6B80;stroke-width:1.6}34%{stroke:#C5D3DF;stroke-width:1}}
-@keyframes lab{0%,100%{fill:#4B5F70}8%,26%{fill:#0B6B80}34%{fill:#4B5F70}}
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .mk path{fill:#0B1118;stroke:#0B6B80;stroke-width:6;stroke-dasharray:3200;animation:draw 2.6s ease-out both}
 .rg{fill:none;stroke:#C5D3DF;animation:ring 7.5s linear infinite}
-.lb{fill:#4B5F70;animation:lab 7.5s linear infinite}
 .rule{transform-origin:64px 0;animation:grow 1s .5s cubic-bezier(.2,.7,.2,1) both}
 @media (prefers-reduced-motion: reduce){
 *{animation:none!important}
@@ -39,11 +37,6 @@ text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif}
 <path d="M0 568 L68 80 L301 298 L521 60 L481 50 L622 0 L593 131 L568 96 L178 568 L92 568 L245 365 L131 249 L88 568 Z"/>
 <path d="M272 483 L343 394 L343 568 L296 568 L296 483 Z"/>
 <path d="M363 369 L526 178 L708 568 L616 568 L486 287 L403 389 L503 389 Q513 389 521 406 L524 413 Q537 442 517 460 L452 520 L560 520 L586 568 L363 568 L363 532 L460 440 Q467 432 455 432 L363 432 Z"/>
-</g>
-<g class="m" font-size="11" text-anchor="middle">
-<rect x="657" y="28" width="66" height="16" fill="#F4F7FA"/><text class="lb" style="animation-delay:2.6s" x="690" y="40">propose</text>
-<rect x="657" y="49" width="66" height="16" fill="#F4F7FA"/><text class="lb" style="animation-delay:5.1s" x="690" y="61">validate</text>
-<rect x="657" y="68" width="66" height="16" fill="#F4F7FA"/><text class="lb" style="animation-delay:7.6s" x="690" y="80">approve</text>
 </g>
 <text class="m up" style="animation-delay:.1s" x="64" y="78" font-size="13" letter-spacing="3.5" fill="#0B6B80">ENGINEERING × LEADERSHIP</text>
 <text class="up" style="animation-delay:.25s" x="64" y="136" font-size="46" font-weight="700" fill="#0B1118">Mubashir Hussain</text>
