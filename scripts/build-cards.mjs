@@ -8,7 +8,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const USER = 'Mike12alpha';
-const SITE = 'https://mike12alpha.github.io';
+const SITE = 'https://mike12alpha.com';
 const OUT = join(dirname(fileURLToPath(import.meta.url)), '..', 'assets', 'cards');
 
 const THEMES = {
